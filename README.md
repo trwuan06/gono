@@ -18,7 +18,7 @@
 ## Tại sao nên dùng GọnỔ?
 
 - **Siêu nhẹ & nhanh**: Viết hoàn toàn bằng **Rust + Slint** (ứng dụng native, không dùng Electron/WebView), khởi động tức thì và quét ổ cứng tốc độ cao.
-- **Hiểu đúng rác thực tế tại Việt Nam**: Nhận diện cache/bộ cài cũ của **Zalo, CapCut, Chrome, Discord, Figma**, file tải trùng trong `Downloads` / `Desktop`, cũng như bộ đệm lập trình & AI (`node_modules`, `npm`, `pip`, `NuGet`, `Docker`, `HuggingFace`).
+- **Hiểu đúng rác thực tế tại Việt Nam**: Nhận diện cache/bộ cài cũ của **Zalo, CapCut, Adobe (Premiere, After Effects, Photoshop), Figma, Chrome, Discord**, file tải trùng trong `Downloads` / `Desktop`, cũng như bộ đệm lập trình & AI (`node_modules`, `npm`, `pip`, `NuGet`, `Docker`, `HuggingFace`).
 - **An toàn trước tiên**: Bạn luôn xem trước và chủ động chọn mục cần xoá. Mặc định chuyển vào **Thùng rác** để có thể khôi phục; không đụng vào tệp hệ thống hay dữ liệu đám mây.
 - **Riêng tư tuyệt đối**: Miễn phí, không quảng cáo, không cần tài khoản, không thu thập hay gửi dữ liệu người dùng ra ngoài.
 
@@ -28,11 +28,12 @@
 
 | Chức năng | Mô tả |
 | :--- | :--- |
-| **Dọn nhanh** | Quét và dọn tệp tạm Windows, Crash Dumps, gói cập nhật cũ, bộ cài bỏ quên, cache trình duyệt *(giữ nguyên lịch sử, cookie & đăng nhập)*, cache Zalo/CapCut, file tải trùng, Docker/NPM/PIP/HuggingFace. |
+| **Dọn nhanh** | Quét và dọn tệp tạm Windows, Crash Dumps, gói cập nhật cũ, bộ cài bỏ quên, cache trình duyệt theo từng hồ sơ *(giữ nguyên lịch sử, cookie & đăng nhập)*, cache Media (CapCut, Adobe/Photoshop, Figma), cache Zalo, file tải trùng, Docker/NPM/PIP/HuggingFace; hỗ trợ tìm kiếm & loại trừ tệp không muốn dọn. |
 | **Dọn sâu** | Quét toàn ổ để phát hiện các thư mục rác, dự án cũ ít dùng (`node_modules`, `target`, build cache...) chiếm nhiều dung lượng. |
 | **Cây thư mục** | Trực quan hoá dung lượng từng thư mục từ lớn đến nhỏ, biết ngay thứ gì đang "ngốn" ổ cứng. |
+| **Tệp lớn** | Liệt kê các tệp cá nhân từ 100 MB trở lên (lớn nhất xếp trên, tự bỏ qua tệp hệ thống, ứng dụng và game) để tự chọn dọn nhanh. |
 | **Ứng dụng** | Liệt kê ứng dụng đã cài, phát hiện phần mềm lâu không mở để gỡ gọn gàng. |
-| **Tình trạng ổ cứng** | Theo dõi nhanh dung lượng trống và tình trạng sức khoẻ ổ đĩa. |
+| **Tình trạng ổ cứng** | Theo dõi nhanh dung lượng trống và tình trạng sức khoẻ ổ đĩa, hỗ trợ **Bỏ qua / Báo lại** cảnh báo theo từng ổ. |
 | **Tuỳ biến & Cập nhật** | Giao diện Sáng / Tối / Tự động theo máy, tuỳ chỉnh cỡ chữ (80% – 110%), hỗ trợ 6 ngôn ngữ (Tiếng Việt, English, Deutsch, Français, Español, Português) và tự động báo khi có bản mới. |
 
 ---
